@@ -10,7 +10,7 @@
 
 We believe in reimagining how software behaves. Each of our projects is a unique exploration, designed to solve specific challenges with elegance, simplicity, and a human touch:
 
-* **Arabinum** — A search system that transforms results into a seamless, continuous feed, stripping away distractions so you can focus on clarity.
+* **Arabinum** — Ai multi media interactive search experience
 * **Butterfly CSS** — A lightweight, attribute-based CSS framework crafted to make UI development feel intuitive and effortless.
 * **Astrolabe** — A vibrant discovery hub where Arabic builders can publish, explore, and champion experimental projects and emerging tools.
 
